@@ -1,0 +1,10 @@
+<suite name ="Loginsuit">
+<test name ="LoginTestCase">
+<classes>
+<class name= "logintestcase.BothCorrect"/>
+<class name= "logintestcase.LoginPage"/>
+<class name= "logintestcase.WrongPassword"/>
+<class name= "logintestcase.WrongUserName"/>
+</classes>
+</test>
+</suite>

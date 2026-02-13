@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Loginsuit]">
+  <test thread-count="5" name="LoginTestCase(failed)">
+    <classes>
+      <class name="logintestcase.BothCorrect">
+        <methods>
+          <include name="correctUserNameandPassword"/>
+        </methods>
+      </class> <!-- logintestcase.BothCorrect -->
+      <class name="logintestcase.WrongPassword">
+        <methods>
+          <include name="wrongPasswordCorrectUserName"/>
+        </methods>
+      </class> <!-- logintestcase.WrongPassword -->
+      <class name="logintestcase.WrongUserName">
+        <methods>
+          <include name="wrongUserNameandPassword"/>
+        </methods>
+      </class> <!-- logintestcase.WrongUserName -->
+      <class name="logintestcase.LoginPage">
+        <methods>
+          <include name="loginWithCorrectUserName"/>
+        </methods>
+      </class> <!-- logintestcase.LoginPage -->
+    </classes>
+  </test> <!-- LoginTestCase(failed) -->
+</suite> <!-- Failed suite [Loginsuit] -->
